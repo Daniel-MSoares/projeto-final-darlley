@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>techstore</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>techstore</h1>
+
+        <nav>
+            <a href="#inicio">início</a>
+            <a href="#produtos">produtos</a>
+        </nav>
+
+        <button onclick="abrirCarrinho()">
+            🛒 carrinho (<span id="contador">0</span>)
+        </button>
+    </header>
+
+    <section class="inicio" id="inicio">
+        <h2>bem-vindo à nossa loja!</h2>
+        <p>os melhores produtos de tecnologia para você.</p>
+        <a href="#produtos" class="botao">ver produtos</a>
+    </section>
+
+    <section class="oferta">
+        <h2>ofertas da semana</h2>
+        <p>aproveite nossos produtos de tecnologia!</p>
+    </section>
+
+    <main>
+        <h2>nossos produtos</h2>
+
+        <input
+            type="text"
+            id="pesquisa"
+            placeholder="buscar produto..."
+            oninput="buscarProduto()"
+        >
+
+        <div id="mensagem" class="mensagem" aria-live="polite"></div>
+
+        <div class="produtos" id="produtos"></div>
+
+        <div class="carrinho" id="carrinho">
+            <h2>meu carrinho</h2>
+
+            <div id="itens"></div>
+
+            <h3>total: R$ <span id="total">0,00</span></h3>
+
+            <button onclick="finalizarCompra()">finalizar compra</button>
+            <button onclick="limparCarrinho()">limpar carrinho</button>
+            <button class="fechar" onclick="fecharCarrinho()">fechar</button>
+        </div>
+    </main>
+
+    <footer>
+        <h3>techstore</h3>
+        <p>tecnologia e qualidade em um só lugar.</p>
+        <p>projeto de informática - 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
